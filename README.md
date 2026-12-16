@@ -84,7 +84,7 @@ The tool does not inspect merchant grants, staff permissions, protected-customer
 
 ## Documentation
 
-- [Getting started](docs/cli.md)
+- [Getting started](docs/getting-started.md)
 - [CLI guide](docs/cli.md)
 - [Supported patterns](docs/supported-patterns.md)
 - [Evidence model](docs/evidence-model.md)
